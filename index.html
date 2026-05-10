@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tasty Bites</title>
+<link rel="icon" href="images/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Playfair+Display&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+<body>
+
+<header>
+<h1>Tasty Bites</h1>
+<nav>
+<a href="#home" onclick="document.getElementById('bgMusic').play()">Home</a>
+<a href="#menu">Menu</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+<a href="#quiz">Quiz</a>
+</nav>
+</header>
+
+<section id="home" class="hero">
+<h2>Fresh & Delicious Food</h2>
+<p>Enjoy quality meals made daily.</p>
+<video autoplay muted loop playsinline>
+<source src="video/food.mp4" type="video/mp4">
+</video>
+<audio id="bgMusic" loop controls>
+<source src="audio/music.mp3" type="audio/mpeg">
+</audio>
+</section>
+
+<section id="menu">
+<h2>Our Menu</h2>
+<div class="menu-grid">
+<figure>
+<img src="images/burger.jpg" alt="burger">
+<figcaption>Classic Burger     2.2 BHD</figcaption>
+</figure>
+<figure>
+<img src="images/fries.jpg" alt="fries">
+<figcaption>Crispy Fries     1.4 BHD</figcaption>
+</figure>
+<figure>
+<img src="images/pizza.webp" alt="pizza">
+<figcaption>Margherita Pizza     3.6 BHD</figcaption>
+</figure>
+<figure>
+<img src="images/pasta.jpg" alt="pasta">
+<figcaption>Creamy Pasta     2.7 BHD</figcaption>
+</figure>
+<figure>
+<img src="images/salad.jpeg" alt="salad">
+<figcaption>Fresh Salad     1.9 BHD</figcaption>
+</figure>
+<figure>
+<img src="images/cake.webp" alt="dessert">
+<figcaption>Chocolate Cake  1.6 BHD</figcaption>
+</figure>
+</div>
+<details>
+<summary>More Items</summary>
+<p>Specialty Drinks, Appetizers, Kids Menu, Seasonal Specials</p>
+</details>
+</section>
+
+<section id="about">
+<h2>About</h2>
+<p>We started as a small restaurant and now we serve many happy customers everyday.</p>
+<p>Customer Satisfaction</p>
+<progress value="90" max="100"></progress>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<form id="contactForm">
+<input type="text" id="name" placeholder="Name">
+<span id="nameError" class="error"></span>
+<input type="email" id="email" placeholder="Email">
+<span id="emailError" class="error"></span>
+<button type="submit">Send</button>
+<p id="formMsg"></p>
+</form>
+</section>
+
+<section id="quiz">
+<h2>Quick Quiz</h2>
+<div class="quiz-container">
+<p class="quiz-question">What is pizza base made from?</p>
+<div class="quiz-buttons">
+<button onclick="checkAnswer('wrong')" class="quiz-btn">Rice</button>
+<button onclick="checkAnswer('correct')" class="quiz-btn">Dough</button>
+</div>
+<p id="quizResult" class="quiz-result"></p>
+</div>
+</section>
+
+<footer>
+<p>&copy; 2026 Tasty Bites</p>
+<p>Hussain Abdali - 202406427</p>
+<p>WM6004 - Website Authoring 2</p>
+</footer>
+</body>
+</html>
